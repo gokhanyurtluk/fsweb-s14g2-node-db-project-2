@@ -1,5 +1,9 @@
-const getAll = () => {
+const db = require("../../data/db-config");
+
+const getAll = async () => {
   // HOKUS POKUS
+  const carsTable = db('cars');
+  return await carsTable;
 }
 
 const getById = () => {
@@ -8,4 +12,11 @@ const getById = () => {
 
 const create = () => {
   // HOKUS POKUS
+}
+
+module.exports = {
+  getAll,
+  getById,
+  create
+
 }
